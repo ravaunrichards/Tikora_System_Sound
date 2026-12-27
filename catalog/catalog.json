@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "product": "Tikora System Sound",
+  "items": [
+    {
+      "id": "soft-click",
+      "name": "Soft Click",
+      "category": "Interface",
+      "asset": "assets/audio/soft-click.wav",
+      "status": "planned",
+      "license": "original-production-required"
+    },
+    {
+      "id": "glass-tap",
+      "name": "Glass Tap",
+      "category": "Interface",
+      "asset": "assets/audio/glass-tap.wav",
+      "status": "planned",
+      "license": "original-production-required"
+    },
+    {
+      "id": "prism-toggle",
+      "name": "Prism Toggle",
+      "category": "Interface",
+      "asset": "assets/audio/prism-toggle.wav",
+      "status": "planned",
+      "license": "original-production-required"
+    },
+    {
+      "id": "metallic-confirm",
+      "name": "Metallic Confirm",
+      "category": "Feedback",
+      "asset": "assets/audio/metallic-confirm.wav",
+      "status": "planned",
+      "license": "original-production-required"
+    },
+    {
+      "id": "soft-cancel",
+      "name": "Soft Cancel",
+      "category": "Feedback",
+      "asset": "assets/audio/soft-cancel.wav",
+      "status": "planned",
+      "license": "original-production-required"
+    },
+    {
+      "id": "drawer-glide",
+      "name": "Drawer Glide",
+      "category": "Navigation",
+      "asset": "assets/audio/drawer-glide.wav",
+      "status": "planned",
+      "license": "original-production-required"
+    },
+    {
+      "id": "panel-open",
+      "name": "Panel Open",
+      "category": "Navigation",
+      "asset": "assets/audio/panel-open.wav",
+      "status": "planned",
+      "license": "original-production-required"
+    },
+    {
+      "id": "panel-close",
+      "name": "Panel Close",
+      "category": "Navigation",
+      "asset": "assets/audio/panel-close.wav",
+      "status": "planned",
+      "license": "original-production-required"
+    },
+    {
+      "id": "success-chime",
+      "name": "Success Chime",
+      "category": "Feedback",
+      "asset": "assets/audio/success-chime.wav",
+      "status": "planned",
+      "license": "original-production-required"
+    },
+    {
+      "id": "warning-pulse",
+      "name": "Warning Pulse",
+      "category": "Feedback",
+      "asset": "assets/audio/warning-pulse.wav",
+      "status": "planned",
+      "license": "original-production-required"
+    }
+  ]
+}
