@@ -1,0 +1,6 @@
+import fs from 'node:fs';import path from 'node:path';
+const sampleRate=24000,duration=.32;
+const tones=[['soft-click',880,.055],['glass-tap',1320,.12],['prism-toggle',740,.18],['metallic-confirm',990,.22],['soft-cancel',440,.16],['drawer-glide',520,.24],['panel-open',620,.19],['panel-close',390,.19],['success-chime',1046,.3],['error-buzz',180,.2]];
+function wav(freq,seconds){const n=Math.floor(sampleRate*seconds),data=Buffer.alloc(n*2);for(let i=0;i<n;i++){const t=i/sampleRate,env=Math.min(1,i/(sampleRate*.012))*Math.max(0,1-i/n);const v=Math.sin(2*Math.PI*freq*t)*env*.24;data.writeInt16LE(Math.round(v*32767),i*2)}const h=Buffer.alloc(44);h.write('RIFF',0);h.writeUInt32LE(36+data.length,4);h.write('WAVE',8);h.write('fmt ',12);h.writeUInt32LE(16,16);h.writeUInt16LE(1,20);h.writeUInt16LE(1,22);h.writeUInt32LE(sampleRate,24);h.writeUInt32LE(sampleRate*2,28);h.writeUInt16LE(2,32);h.writeUInt16LE(16,34);h.write('data',36);h.writeUInt32LE(data.length,40);return Buffer.concat([h,data])}
+for(const [id,f,d] of tones){const p=path.join('assets/system',id+'.wav');fs.mkdirSync(path.dirname(p),{recursive:true});fs.writeFileSync(p,wav(f,d))}
+console.log('Generated',tones.length,'original system sound WAV files.');
